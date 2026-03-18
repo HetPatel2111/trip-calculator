@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help</title>
+  <link rel="stylesheet" href="../assets/css/common.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">FAIRSPLIT</div>
+    <ul class="menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Help</h1>
+    <p>Find answers to your questions and learn how to use our platform effectively.</p>
+  </header>
+
+  <section class="content">
+    <h2>How It Works</h2>
+    <p>1. Create a group and add your expenses.</p>
+    <p>2. Share the group with your friends.</p>
+    <p>3. Calculate who owes what in a hassle-free manner.</p>
+
+    <h2>FAQs</h2>
+    <p><strong>Q:</strong> Is this service free to use?<br>
+       <strong>A:</strong> Yes, it is completely free.</p>
+
+    <p><strong>Q:</strong> Do I need to create an account?<br>
+       <strong>A:</strong> No, you can start using it without creating an account.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 FairSplit. All rights reserved.
+  </footer>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("nav a").forEach(anchor => {
+          anchor.addEventListener("click", function (e) {
+              const href = this.getAttribute("href");
+              if (href.startsWith("#")) {
+                  e.preventDefault();
+                  const target = document.querySelector(href);
+                  if (target) target.scrollIntoView({ behavior: "smooth" });
+              } else {
+                  window.location.href = href;
+              }
+          });
+      });
+  });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #00bcd4, #8e44ad);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    position: relative;
+    right: 30px;
+}
+
+.logo {
+    width: 200px;
+}
+
+.site-name {
+    font-family: 'Pacifico', cursive;
+    font-size: 75px;
+    font-weight: bold;
+    color: #FFC0CB;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+    margin: 0;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    color: #333;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 420px;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center; /* center-aligns buttons */
+}
+
+
+.btn {
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    width: 300px; /* updated from 100% */
+    min-width: 140px;
+}
+
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 14px;
+    color: white;
+}

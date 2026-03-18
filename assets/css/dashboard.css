@@ -1,0 +1,116 @@
+/* Apply your background gradient to the full page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #00bcd4, #8e44ad);
+    min-height: 100vh;
+}
+
+/* Top-right logout button */
+.logout-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: #b02a37;
+}
+
+/* Main white content box */
+.container {
+    max-width: 900px;
+    margin: 100px auto 40px auto;
+    padding: 40px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Nav buttons */
+.nav-links {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #0056b3;
+}
+
+/* Invite */
+.invite-section {
+    text-align: right;
+    margin-top: -30px;
+}
+
+.invite-section a {
+    background-color: #28a745;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.invite-section a:hover {
+    background-color: #1e7e34;
+}
+
+.invite-form {
+    display: none;
+    margin-top: 10px;
+}
+
+/* Trip cards */
+.trip-card {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+}
+
+/* Form buttons */
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Optional: Messages */
+.success {
+    color: green;
+    font-weight: bold;
+}
+.error {
+    color: red;
+    font-weight: bold;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page with Navigation</title>
+  <link rel="stylesheet" href="assets/css/home.css">
+</head>
+
+<body>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.body.style.opacity = "0";
+        setTimeout(() => {
+            document.body.style.transition = "opacity 0.8s ease-in-out";
+            document.body.style.opacity = "1";
+        }, 100);
+    
+        const nav = document.querySelector("nav");
+        nav.style.transform = "translateY(-100px)";
+        setTimeout(() => {
+            nav.style.transition = "transform 0.8s ease-out";
+            nav.style.transform = "translateY(0)";
+        }, 200);
+    
+        document.querySelectorAll(".feature").forEach(card => {
+            card.style.transition = "transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out";
+            card.addEventListener("mouseover", function () {
+                this.style.transform = "scale(1.05)";
+                this.style.boxShadow = "0px 10px 30px rgba(0, 255, 255, 0.5)";
+            });
+            card.addEventListener("mouseout", function () {
+                this.style.transform = "scale(1)";
+                this.style.boxShadow = "none";
+            });
+        });
+    
+        const startButton = document.querySelector(".start-button");
+        if (startButton) {
+            startButton.style.transition = "transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out";
+            startButton.addEventListener("mouseover", function () {
+                this.style.transform = "scale(1.1)";
+                this.style.boxShadow = "0 0 15px rgba(0, 255, 255, 0.8)";
+            });
+            startButton.addEventListener("mouseout", function () {
+                this.style.transform = "scale(1)";
+                this.style.boxShadow = "none";
+            });
+        }
+    
+        document.querySelectorAll("nav a").forEach(anchor => {
+            anchor.addEventListener("click", function (e) {
+                const href = this.getAttribute("href");
+    
+                if (href.startsWith("#")) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: "smooth" });
+                    }
+                } else {
+                    window.location.href = href;
+                }
+            });
+        });
+    });
+    </script>
+
+  <nav>
+    <div class="logo">FAIRSPLIT</div>
+    <ul class="menu">
+      <li><a href="starting html pages/about.html">About Us</a></li>
+      <li><a href="starting html pages/help.html">Help</a></li>
+      <li><a href="starting html pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Easy Splitting of Group Expenses</h1>
+    <p>The simplest way to calculate who owes what</p>
+    <a href="starting html pages/login & signup.html">
+      <button class="start-button">Start Now</button>
+    </a>
+  </header>
+
+  <section class="features">
+    <div class="feature">
+      <img src="assets/images/1st.webp.jpg" alt="Manage debts">
+      <h3>Smartly manage debts between friends</h3>
+      <p>FairSplit makes sharing bills with friends easy, free, and hassle-free.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/images/2nd.jpg" alt="Example">
+      <h3>Here's an example</h3>
+      <p>See how Jack, Jane, and John split their ski trip expenses.</p>
+    </div>
+    <div class="feature">
+      <img src="assets/images/3rd.webp.jpg" alt="Who owes what">
+      <h3>Now, who owes what?</h3>
+      <p>Keep track of each person's contributions and settle up easily.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 FairSplit. All rights reserved.
+  </footer>
+
+</body>
+
+</html>
